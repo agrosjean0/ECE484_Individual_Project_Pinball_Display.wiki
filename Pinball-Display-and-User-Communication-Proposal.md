@@ -31,9 +31,10 @@ With communication established between the state of the playfield and controller
 I want to prioritize the physical indication of the score since it's a critical part of the game, however, since some users might dislike taking their eyes off of the playfield during gameplay auditory indications can be utilized to indicate events to the user. I plan to utilize the sensor readings from the playfield to generate positive and negative states of the game to the user. For example, when points are scored I want the buzzer to play a victory sound effect. 
 #### Mounting Devices
 Put the LCD in the back of the box, but the score in the playfield, so the user never has to take their eyes off of the game
-
+.................
 #### Additional Features
 If the aforementioned features are successfully implemented and additional time is left for the project plan to add more details to the LCD on the back wall of the playfield and add lights for visual appeal of the game. One thing people tend to enjoy about games is being spectated and spectating. By updating the back display with more details and adding lights, the possibility of making the game entertaining for spectators is more of a possibility. 
 ## Why? 
 Balance of plenty of information before gameplay begins then limited useful info after the fact so that user can properly focus on game 
 focus on sound indicators so that user can focus on the game rather than display
+.....................
