@@ -3,7 +3,7 @@
 ## Introduction / Goal 
 A critical component of any game is successfully communicating what the goal of the game is or in simple terms "How can I win?". My goal is to not only provide clear communication of how the user can win the game before gameplay begins, but I also want to accurately and efficiently communicate the state of the game to the user during gameplay. By using limited textual indicators easily visible to the users and focusing more on auditory indicators I hope to create a more interactive environment that allows users to focus more on playing the game rather than on wasting effort on understanding how good they are doing. 
 ## Component Selection
-* (1) Arduino Uno
+* (2) Arduino Uno
 * (1) Arduino USB Connector
 * (1) 128x64 Pixel OLED Display Module
 ![OLED Display](https://m.media-amazon.com/images/I/61EINVXbewL._AC_SX679_.jpg)
