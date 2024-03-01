@@ -17,6 +17,7 @@ Optional
 * Multiplexer
 
 Historically, pinball machines utilized DMD (dot matrix displays) to communicate details for the game such as score and rules. These displays were limited in the amount of information that could be communicated and were later replaced by LCD screens which could more easily display large amounts of information to the players. For my project, I have selected an OLED (organic light emitting diode) over the LCD and DMD displays, because of the quantity of information I need to display for the directions. For displaying the score I wanted to be a bit more classic and selected a 7-segment display. 
+## Rough Draft Wiring Diagram
 ## Development Process 
 #### Directions
 The development process will begin with successfully printing readable directions for the game on the OLED display. The basics of how pinball is played will be legibly printed on the screen and any additional features of our game will be explained. Based on the amount of text displayed a scrolling function might need to be implemented. The Adafruit SSD1306 library seems like it will be sufficient to easily accomplish this on the OLED.
