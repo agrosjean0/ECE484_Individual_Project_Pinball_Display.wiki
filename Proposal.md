@@ -6,7 +6,6 @@ A critical component of any game is successfully communicating what the goal of 
 * (1) Arduino Uno
 * (1) Arduino USB Connector
 * (1) 128x64 Pixel OLED Display Module
-![OLED Display](https://m.media-amazon.com/images/I/61EINVXbewL._AC_SX679_.jpg)
 * (1) 4 digit 7-Segment-Display Score Display
 * (1) 74HC595N
 * (4) 1kOhm resistors
