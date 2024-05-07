@@ -23,7 +23,10 @@ My design consists of two Arduinos utilized for separate purposes, displaying th
      - Attempted communication between the playfield and display controllers using I2C.
      - Built-in Arduino functions for reading data proved to be fast with enough accuracy to update the display promptly. 
      - No game logic was established but there was a working demo of the score updating for the singular IR sensor.
-[Demo: Simple I2C Communication to Update Score](https://youtu.be/ujCYq8BOegA)
+
+[![Demo: Simple I2C Communication to Update Score](https://img.youtube.com/vi/ujCYq8BOegA/0.jpg)](https://www.youtube.com/watch?v=ujCYq8BOegA)
+
+
 * 5/2  
      - LCD code implemented using buffer array to display scrolling messages for directions.
 * 5/5  
