@@ -23,10 +23,14 @@ My design consists of two Arduinos utilized for separate purposes, displaying th
      - Attempted communication between the playfield and display controllers using I2C.
      - Built-in Arduino functions for reading data proved to be fast with enough accuracy to update the display promptly. 
      - No game logic was established but there was a working demo of the score updating for the singular IR sensor.
+
 [![Demo: Simple I2C Communication to Update Score](https://img.youtube.com/vi/ujCYq8BOegA/0.jpg)](https://www.youtube.com/watch?v=ujCYq8BOegA)
+
 * 5/2  
      - LCD code implemented using buffer array to display scrolling messages for directions.
+
 [![Demo: Simple I2C Communication to Update Score](https://img.youtube.com/vi/QA9UPYlx9RM/0.jpg)](https://youtube.com/watch/?v=QA9UPYlx9RM)
+
 * 5/5  
      - Final code ready for integration completed.
      - Piezo sounds constructed and implemented in Scoreboard code with logic to be completed later. 
@@ -37,7 +41,9 @@ My design consists of two Arduinos utilized for separate purposes, displaying th
      - After the ball passes the drain IR sensor three times, the score goes back to 0. 
      - Sound effects played for both bad and good events in the field based on the sensor 
      - Recognized that piezo delays for tone interrupted the 7-Segment display for too long, so the delay_2 function was established. 
+
 [![Demo: Game Logic](https://img.youtube.com/vi/R-cNpH3E8zk/0.jpg)](https://youtube.com/watch/?v=R-cNpH3E8zk)
+
 * 5/7  
      - Assembly completed. 
      - Arduino is placed on the back wall of cardboard to allow the user to view the score easily. 
