@@ -29,6 +29,7 @@ My design consists of two Arduinos utilized for separate purposes, displaying th
 
 * 5/2  
      - LCD code implemented using buffer array to display scrolling messages for directions.
+[![Demo: Simple I2C Communication to Update Score](https://img.youtube.com/vi/QA9UPYlx9RM/0.jpg)](https://youtube.com/watch/?v=QA9UPYlx9RM)
 * 5/5  
      - Final code ready for integration completed.
      - Piezo sounds constructed and implemented in Scoreboard code with logic to be completed later. 
