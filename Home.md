@@ -48,6 +48,12 @@ My design consists of two Arduinos utilized for separate purposes, displaying th
 
 # Demo
 
+# Summary 
+Answer one of the following: 
+* A focus on showing how you used power reduction techniques to make the system more viable for actual production
+* A focus on showing how you tested your circuit and included Defensive programming techniques to make sure the system works
+* A description of the development process and what is unique about your solution to the design
+
 # References: 
 * [Implementing I2C Protocol for Arduino](https://docs.arduino.cc/learn/communication/wire/)
 * [7-Segment Display Wiring & Starting Code](https://projecthub.arduino.cc/SAnwandter1/programming-4-digit-7-segment-led-display-5c4617)
