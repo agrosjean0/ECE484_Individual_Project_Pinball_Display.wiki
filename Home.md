@@ -4,9 +4,14 @@ This report includes images of my project set up with descriptions of the wiring
 My design consists of two Arduinos utilized for separate purposes, displaying the directions and indicating the results of the gameplay. 
 
 ### The Directions Display
+|    TinkerCad Wiring Diagram     |         Physical Wiring         |
+| ------------------------------- | ------------------------------- |
+|![tinker1](https://github.com/agrosjean0/ECE484_Individual_Project_Pinball_Display/assets/92696445/23e6c0c0-ac64-4396-9a8a-211a7f780575)| ![directions](https://github.com/agrosjean0/ECE484_Individual_Project_Pinball_Display/assets/92696445/ee13a502-5a01-4c9c-9aaf-281a6e9dfe67) |
 
 ### The Score Board 
-
+|    TinkerCad Wiring Diagram     |         Physical Wiring         |
+| ------------------------------- | ------------------------------- |
+|![tinker2](https://github.com/agrosjean0/ECE484_Individual_Project_Pinball_Display/assets/92696445/fa013d2c-d9d0-4fad-9ea6-de05aadda30b)|![score](https://github.com/agrosjean0/ECE484_Individual_Project_Pinball_Display/assets/92696445/caa1cef7-ef82-4647-85c4-9f04538ed0da)|
 # Design Diary  
 * 4/4  
      - Beginning design process with directions OLED display. Recognized difficulties with addressing and limited pins.  
