@@ -53,7 +53,7 @@ My design consists of two Arduinos utilized for separate purposes, displaying th
 
 # Demo
 Here is a full video demo of the Pinball machine working with my implemented portion. 
-[![Full Pinball Demo](https://img.youtube.com/vi/????/0.jpg)](https://youtube.com/watch/?v=?????)
+[![Full Pinball Demo](https://img.youtube.com/vi/GZzr6mekYbU/0.jpg)](https://youtube.com/watch/?v=GZzr6mekYbU)
 
 # Summary 
 Answer one of the following: 
