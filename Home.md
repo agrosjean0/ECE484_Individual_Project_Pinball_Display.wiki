@@ -75,7 +75,9 @@ Here is a full video demo of the Pinball machine working with my implemented por
 # Summary 
 Overall, my design completes the intended purposes of informing the user how to play the game pre-playing. Additionally, it gives users auditory and visual cues to indicate how a player is doing. 
 
-The thing most unique to my design is my use of functions to keep the 7 segment display updated constantly. The display cannot perform while under delays, so I created the delay_2 function in my scoreboard.ino code to make sure that the board was updated in the midst of still playing sound effects, so the user would always have access to their score.  
+The thing most unique to my design is my use of functions to keep the 7-segment display updated constantly. The display cannot perform while under delays, so I created the delay_2 function in my scoreboard.ino code to make sure that the board was updated in the midst of still playing sound effects, so the user would always have access to their score.  
+
+I also believe our the use of I2C communication provided quick and accurate results which allowed the game to run smoothly. 
 
 # References: 
 * [Implementing I2C Protocol for Arduino](https://docs.arduino.cc/learn/communication/wire/)
